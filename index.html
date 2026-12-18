@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Keep everyday reminders, notes and time goals in one place with Nudge. Focus with Deep Dive, track your hours and create reports to review your progress.">
+  <meta property="og:title" content="Nudge — A little help for your day">
+  <meta property="og:description" content="Keep reminders and notes close, make time for what matters, and review your progress with time tracking and PDF reports.">
+  <meta property="og:type" content="website">
+  <title>Nudge — A little help for your day</title>
+  <link rel="icon" type="image/png" href="assets/hourglass-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Nudge home">
+        <img src="assets/hourglass-mark.webp" alt="" width="31" height="40">
+        <span>nudge<span class="brand-period">.</span></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <p class="nav-menu-label" aria-hidden="true">Explore Nudge</p>
+        <a href="#how-it-works" aria-current="location">How it works</a>
+        <a href="#your-time">Your time</a>
+        <a href="#feature-details">More features</a>
+        <a class="nav-download" href="https://github.com/LuckyLogos/Nudge/releases/latest/download/Nudge.apk" data-latest-download>Download <span aria-hidden="true">↓</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero canvas-section" aria-labelledby="hero-title">
+      <div class="hero-dots" aria-hidden="true"></div>
+      <div class="canvas-motion" aria-hidden="true">
+        <span class="canvas-tile tile-a"></span><span class="canvas-tile tile-b"></span>
+        <span class="canvas-tile tile-c"></span><span class="canvas-tile tile-d"></span>
+        <svg class="canvas-wire wire-a" viewBox="0 0 330 120"><path d="M4 80 C75 80 75 12 145 20 S238 105 320 46"/><path d="M307 37 L321 45 L307 54"/></svg>
+        <svg class="canvas-wire wire-b" viewBox="0 0 330 120"><path d="M4 60 C90 60 90 110 165 88 S250 14 320 30"/><path d="M306 22 L321 30 L306 38"/></svg>
+        <svg class="canvas-pointer" viewBox="0 0 24 31"><path d="M2 1 L22 16 L13.5 17.2 L17.8 27.2 L13.4 29 L9.2 19 L3.2 25 Z"/></svg>
+      </div>
+
+      <div class="hero-inner shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A simple place to keep life in view</p>
+          <h1 id="hero-title">Keep your day<br><em>a little clearer.</em></h1>
+          <p class="hero-description">Nudge helps you remember everyday things, save your thoughts, make time for what matters, and see where your hours go.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/LuckyLogos/Nudge/releases/latest/download/Nudge.apk" data-latest-download><span class="button-icon" aria-hidden="true">↓</span> Download for Android</a>
+            <a class="text-link" href="#how-it-works">See how it works <span aria-hidden="true">↘</span></a>
+          </div>
+          <p class="hero-meta">Android app <i></i> Free to download</p>
+        </div>
+        <div class="hero-art reveal" role="group" aria-label="Preview of the Nudge Today screen">
+          <div class="hero-tile tile-note" aria-hidden="true"><span>DON'T FORGET</span><i></i><i></i><i></i></div>
+          <figure class="phone phone-main phone-main-solo" data-parallax="0.05"><img src="assets/today-notification.webp" width="961" height="2048" alt="Nudge Today screen with an on-screen reminder notification, quick-thought field, and daily task list." fetchpriority="high"></figure>
+          <span class="hero-yellow-square square-one" aria-hidden="true"></span>
+          <span class="hero-yellow-square square-two" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="hero-bottom shell"><span>Take a closer look</span><span class="scroll-cue" aria-hidden="true">↓</span><span class="hero-bottom-note">For the things that matter</span></div>
+    </section>
+
+    <section class="intro section-pad shell reveal" aria-labelledby="intro-title">
+      <div class="section-rule"></div>
+      <p class="section-index">A QUICK INTRODUCTION</p>
+      <div class="intro-layout">
+        <h2 id="intro-title">One place for what you want to <em>remember—and what you want to make time for.</em></h2>
+        <p>Nudge brings everyday tools for reminders, notes, focus, and time tracking into one place. Write down what you need to do, set time goals, focus on one task, and look back at how you spent your time.</p>
+      </div>
+    </section>
+
+    <section class="journey section-pad feature-showcase" id="how-it-works" aria-labelledby="journey-title">
+      <div class="shell">
+        <div class="section-rule"></div>
+        <header class="feature-showcase-heading reveal" id="feature-details">
+          <p class="section-index">A LOOK INSIDE NUDGE</p>
+          <h2 id="journey-title">A little help with<br><em>the things that fill your day.</em></h2>
+          <p>Explore reminders, notes, focused sessions, and a clearer view of your hours. Take a look around and see what works for you.</p>
+        </header>
+
+        <div class="feature-mosaic-layout">
+          <article class="feature-mosaic feature-mosaic-planning reveal" aria-labelledby="feature-planning-title">
+            <div class="feature-mosaic-copy">
+              <p class="feature-kicker">PLANS &amp; DATES</p>
+              <h3 id="feature-planning-title">Keep the details close.</h3>
+              <p>Your Today screen keeps everyday tasks in view. Use Calendar and event reminders to look ahead, keep important dates close, and choose when you want to be reminded.</p>
+            </div>
+            <div class="feature-triptych-stage feature-content-triptych feature-content-triptych-planning" role="group" aria-label="Three planning views: notification access, calendar and event alerts">
+              <figure class="feature-triptych-phone feature-triptych-left">
+                <a class="feature-device" href="assets/notification-permission.webp" target="_blank" rel="noopener" aria-label="Open reminder notification permission screenshot at full size">
+                  <img src="assets/notification-permission.webp" width="957" height="2048" alt="Nudge Today screen with the notification-permission prompt open and the task list visible behind it." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Reminders</b><span>Choose when Nudge can alert you</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-center">
+                <a class="feature-device" href="assets/calendar-day-overview.webp" target="_blank" rel="noopener" aria-label="Open Calendar screenshot at full size">
+                  <img src="assets/calendar-day-overview.webp" width="954" height="2048" alt="Nudge Calendar and Notes day overview with a monthly calendar, selected date, observances, and scheduled reminders." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Calendar</b><span>Dates, notes and reminders together</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-right">
+                <a class="feature-device" href="assets/event-reminder.webp" target="_blank" rel="noopener" aria-label="Open Event alerts screenshot at full size">
+                  <img src="assets/event-reminder.webp" width="966" height="2048" alt="Nudge global event reminder settings, including event-day alerts and advance-notification options." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Events</b><span>Choose when important dates remind you</span></figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-mosaic feature-mosaic-focus reveal" aria-labelledby="feature-focus-title">
+            <div class="feature-mosaic-copy">
+              <p class="feature-kicker">NOTES &amp; FOCUS</p>
+              <h3 id="feature-focus-title">Save a thought. Make room for one thing.</h3>
+              <p>Keep useful notes and reminders close. When you’re ready to focus, start a Deep Dive and choose a duration that works for you.</p>
+            </div>
+            <div class="feature-triptych-stage feature-content-triptych feature-content-triptych-focus" role="group" aria-label="Three ways to capture and focus: record time, keep notes and start a Deep Dive">
+              <figure class="feature-triptych-phone feature-triptych-left">
+                <a class="feature-device" href="assets/time-entry.webp" target="_blank" rel="noopener" aria-label="Open Record Time screenshot at full size">
+                  <img src="assets/time-entry.webp" width="965" height="2048" alt="Nudge time-entry sheet with target shortcuts, a note field and Save Time Entry action." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Time entry</b><span>Keep track of time spent</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-center">
+                <a class="feature-device" href="assets/notes.webp" target="_blank" rel="noopener" aria-label="Open Your notes screenshot at full size">
+                  <img src="assets/notes.webp" width="966" height="2048" alt="Nudge Your Notes screen with search, the Deep Dive shortcut and active reminders." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Notes</b><span>Keep tasks and thoughts together</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-right">
+                <a class="feature-device" href="assets/deep-dive.webp" target="_blank" rel="noopener" aria-label="Open Deep Dive screenshot at full size">
+                  <img src="assets/deep-dive.webp" width="968" height="2048" alt="Nudge Deep Dive setup with duration choices, optional reminders and notification styles." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Deep Dive</b><span>Set aside time to focus</span></figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-mosaic feature-mosaic-hours reveal" id="your-time" aria-labelledby="feature-hours-title">
+            <div class="feature-hours-copy">
+              <p class="feature-kicker">TIME &amp; PERSPECTIVE</p>
+              <h3 id="feature-hours-title">See where your hours go.</h3>
+              <p>Make time for the things that matter, then look back at how you used it. The Hours dashboard, Past Months, and Life in Numbers each offer a different perspective.</p>
+              <p class="feature-note-line">Compare the time you planned with the hours you recorded.</p>
+            </div>
+            <div class="feature-triptych-stage" role="group" aria-label="Three views of Nudge Hours: past months, Life in Numbers and the monthly dashboard">
+              <figure class="feature-triptych-phone feature-triptych-left">
+                <a class="feature-device" href="assets/hours-past-months.webp" target="_blank" rel="noopener" aria-label="Open Past Months screenshot at full size">
+                  <img src="assets/hours-past-months.webp" width="959" height="2048" alt="Nudge Past Months view with date-range controls, invested-time totals and daily activity chart." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Past Months</b><span>Look back at earlier periods</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-center">
+                <a class="feature-device" href="assets/hours-history.webp" target="_blank" rel="noopener" aria-label="Open Life in Numbers screenshot at full size">
+                  <img src="assets/hours-history.webp" width="960" height="2048" alt="Nudge Life in Numbers view showing time invested across activities and consistency over time." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Life in Numbers</b><span>Review your time patterns</span></figcaption>
+              </figure>
+              <figure class="feature-triptych-phone feature-triptych-right">
+                <a class="feature-device" href="assets/hours-monthly-overview.webp" target="_blank" rel="noopener" aria-label="Open Hours dashboard screenshot at full size">
+                  <img src="assets/hours-monthly-overview.webp" width="969" height="2048" alt="Nudge Hours dashboard with planned and invested time, daily goals, and activity progress." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Hours Dashboard</b><span>Keep your goals in view</span></figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-mosaic feature-mosaic-report reveal" aria-labelledby="feature-report-title">
+            <div class="feature-mosaic-copy">
+              <p class="feature-kicker">PDF REPORTS</p>
+              <h3 id="feature-report-title">A useful record, ready to keep.</h3>
+              <p>Create a Time Investment Report for a month or date range, export your Deep Dive history, or build a weekly productivity report. Choose the sections you need, then save or share the PDF.</p>
+            </div>
+            <div class="feature-report-pair">
+              <figure class="feature-report-option">
+                <a class="feature-device" href="assets/pdf-export-options.webp" target="_blank" rel="noopener" aria-label="Open PDF export options at full size">
+                  <img src="assets/pdf-export-options.webp" width="959" height="2048" alt="Nudge PDF export options with single-month and multiple-month choices and selectable report sections." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Choose what to include</b><span>Set up the report you need</span></figcaption>
+              </figure>
+              <figure class="feature-report-document">
+                <a class="feature-document-frame" href="assets/report-combined.webp" target="_blank" rel="noopener" aria-label="Open combined Time Investment Report at full size">
+                  <img src="assets/report-combined.webp" width="1080" height="2440" alt="Two-page Nudge Time Investment Report for November 2026, showing the monthly calendar, six time goals, time distribution, streaks, active days, and monthly insights." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Time Investment Report</b><span>A complete record of your progress</span></figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="feature-mosaic feature-mosaic-settings reveal" aria-labelledby="feature-settings-title">
+            <div class="feature-mosaic-copy">
+              <p class="feature-kicker">YOUR PREFERENCES</p>
+              <h3 id="feature-settings-title">Settings that fit your rhythm.</h3>
+              <p>Find the controls for alerts, backups, history, and feedback in one place. Adjust them to keep Nudge working the way you prefer.</p>
+            </div>
+            <div class="feature-settings-visual">
+              <figure class="feature-settings-screen">
+                <a class="feature-device" href="assets/settings-overview.webp" target="_blank" rel="noopener" aria-label="Open Nudge Settings overview at full size">
+                  <img src="assets/settings-overview.webp" width="733" height="1620" alt="A combined Nudge Settings view showing Manage collapsed above the expanded panel with Alerts, Backup, History and Feedback." loading="lazy" decoding="async">
+                </a>
+                <figcaption><b>Settings overview</b><span>Key settings, all in one place</span></figcaption>
+              </figure>
+              <span class="settings-orbit-dot" aria-hidden="true"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-section section-pad" id="download" aria-labelledby="download-title">
+      <div class="download-dots" aria-hidden="true"></div>
+      <span class="download-square square-one" aria-hidden="true"></span><span class="download-square square-two" aria-hidden="true"></span>
+      <div class="download-inner shell reveal">
+        <img class="download-mark" src="assets/hourglass-mark.webp" alt="Nudge hourglass logo" width="72" height="90">
+        <p class="section-index">READY TO TRY IT?</p>
+        <h2 id="download-title">Start with one small thing.</h2>
+        <p>Download Nudge, open Today, and add one thing you want to remember.</p>
+        <a class="button button-primary" href="https://github.com/LuckyLogos/Nudge/releases/latest/download/Nudge.apk" data-latest-download><span class="button-icon" aria-hidden="true">↓</span> Download Nudge for Android</a>
+        <a class="release-link" href="https://github.com/LuckyLogos/Nudge/releases/latest" target="_blank" rel="noopener" data-latest-release>See the release on GitHub ↗</a>
+        <p class="download-meta">Android APK <i></i> Free to download</p>
+      </div>
+    </section>
+
+    <section class="install-section section-pad" aria-labelledby="install-title">
+      <div class="shell install-layout reveal">
+        <div class="install-intro">
+          <p class="section-index">INSTALLING NUDGE</p>
+          <h2 id="install-title">Three simple<br><em>steps to begin.</em></h2>
+          <p>Download the APK, then follow the steps below. Depending on your device, Android may ask you to allow your browser to install apps.</p>
+        </div>
+        <ol class="install-steps">
+          <li><span class="step-no">01</span><div><h3>Download the file</h3><p>Tap “Download Nudge for Android”. The APK will be saved to your phone.</p></div></li>
+          <li><span class="step-no">02</span><div><h3>Open the file</h3><p>Open your browser’s download list or your phone’s Downloads folder, then tap the Nudge APK.</p></div></li>
+          <li><span class="step-no">03</span><div><h3>Install and open</h3><p>Follow the on-screen instructions. Once installation is complete, open Nudge and add your first reminder.</p></div></li>
+        </ol>
+      </div>
+      <div class="shell install-note"><span>!</span><p>Already use Nudge? Back up your data before installing an update.</p><a href="https://github.com/LuckyLogos/Nudge/releases/latest" target="_blank" rel="noopener" data-latest-release>Read the latest release notes ↗</a></div>
+    </section>
+
+    <section class="faq-section section-pad" id="questions" aria-labelledby="faq-title">
+      <div class="shell faq-layout reveal">
+        <div class="faq-intro"><p class="section-index">GOOD TO KNOW</p><h2 id="faq-title">A few quick<br><em>answers.</em></h2><p>More details and the app's source code are available on GitHub.</p><a class="story-link" href="https://github.com/LuckyLogos/Nudge" target="_blank" rel="noopener">Visit Nudge on GitHub ↗</a></div>
+        <div class="faq-list">
+          <details><summary>What is Nudge for?<span>+</span></summary><p>Nudge brings reminders, notes, time goals, focused sessions, and time tracking together. Use it to keep everyday tasks in view and review how you spend your time.</p></details>
+          <details><summary>Do I need an account?<span>+</span></summary><p>No account is required to use the core app.</p></details>
+          <details><summary>Can I back up my information?<span>+</span></summary><p>Yes. Nudge includes a local backup option. Save a backup file and use it to restore your information later.</p></details>
+          <details><summary>Where can I find updates?<span>+</span></summary><p>The latest APKs and release notes are available on the <a href="https://github.com/LuckyLogos/Nudge/releases/latest" target="_blank" rel="noopener">Nudge GitHub Releases page</a>.</p></details>
+        </div>
+      </div>
+    </section>
+  <div class="mobile-download"><a href="https://github.com/LuckyLogos/Nudge/releases/latest/download/Nudge.apk" data-latest-download>↓ Download Nudge</a></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <div class="footer-brand"><a class="brand" href="#top"><img src="assets/hourglass-mark.webp" alt="" width="30" height="38"><span>nudge<span class="brand-period">.</span></span></a><p>A little help for your day.</p></div>
+      <div class="footer-note"><p>Remember what you need to do.<br>Make time for what matters.</p><span>Made for everyday life.</span></div>
+      <div class="footer-links"><a href="https://github.com/LuckyLogos/Nudge" target="_blank" rel="noopener">GitHub repository ↗</a><a href="https://github.com/LuckyLogos/Nudge/releases/latest" target="_blank" rel="noopener">All releases ↗</a><a href="#download">Download Nudge ↓</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span id="year">2026</span> Nudge</span><span>One step at a time.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+</body>
+</html>

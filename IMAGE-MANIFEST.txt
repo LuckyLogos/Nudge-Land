@@ -1,0 +1,19 @@
+Nudge Landing Page — image assets
+
+Displayed Nudge interface assets and supporting marks:
+- today-notification.webp — hero Today screen with active reminder notification
+- notification-permission.webp — notification access prompt on the Today screen
+- calendar-day-overview.webp — calendar and selected-day details
+- event-reminder.webp — global event reminder preferences
+- notes.webp — Your Notes list and Deep Dive shortcut
+- deep-dive.webp — Deep Dive duration and notification setup
+- time-entry.webp — time recording sheet and note field
+- hours-past-months.webp — historical time range and daily activity
+- hours-history.webp — Life in Numbers and time-investment consistency
+- hours-monthly-overview.webp — monthly Hours dashboard and goals
+- pdf-export-options.webp — PDF report selection options
+- report-combined.webp — centred November 2026 two-page Time Investment Report preview with the viewer gutters removed, rounded paper edges, and subtle page shadows
+- settings-overview.webp — unified Settings composition showing the Manage section collapsed above its expanded state, including Alerts, Backup, History and Feedback
+- hourglass-mark.png / hourglass-mark.webp — Nudge hourglass mark
+
+The Plans & Dates, Notes & Focus, and Hours areas use three-phone overlapping compositions built from the supplied screenshots. The hero Today image is not repeated in the gallery.
