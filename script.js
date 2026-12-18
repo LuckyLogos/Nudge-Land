@@ -6,58 +6,62 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root = document.documentElement;
 
+  // Remember an incoming section link, then keep the browser address clean.
+  // The target is still brought into view; only the visible URL fragment is removed.
+  const initialHash = window.location.hash;
+  const cleanCurrentUrl = () => `${window.location.pathname}${window.location.search}`;
+  if (initialHash && window.history && window.history.replaceState) {
+    window.history.replaceState(window.history.state, '', cleanCurrentUrl());
+  }
+
   // Run the coordinated first-visit hero entrance once per page load.
   // Deep links and reduced-motion preferences bypass the entrance sequence.
-  if (!reducedMotion && !window.location.hash) {
+  if (!reducedMotion && !initialHash) {
     root.classList.add('nudge-entrance-ready');
   }
 
   const year = $('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  // Keep APK buttons and the release-notes link aligned with the latest
-  // published stable GitHub Release. The direct /releases/latest/download URL
-  // is also a working fallback if the GitHub API is unavailable.
-  const githubReleaseApi = 'https://api.github.com/repos/LuckyLogos/Nudge/releases/latest';
-  const githubLatestReleasePage = 'https://github.com/LuckyLogos/Nudge/releases/latest';
-  const githubLatestApk = 'https://github.com/LuckyLogos/Nudge/releases/latest/download/Nudge.apk';
-
-  const updateLatestRelease = async () => {
-    const downloadLinks = $$('[data-latest-download]');
-    const releaseLinks = $$('[data-latest-release]');
-
-    // Set robust defaults immediately. These links follow the newest stable
-    // release even when the API request fails or the visitor is offline.
-    downloadLinks.forEach(link => { link.href = githubLatestApk; });
-    releaseLinks.forEach(link => { link.href = githubLatestReleasePage; });
-
-    try {
-      const response = await fetch(githubReleaseApi, {
-        headers: { Accept: 'application/vnd.github+json' },
-        cache: 'default'
+  // Resolve an incoming deep link without leaving a fragment in the address bar.
+  if (initialHash) {
+    const initialTargetId = decodeURIComponent(initialHash.slice(1));
+    const initialTarget = document.getElementById(initialTargetId);
+    if (initialTarget) {
+      window.requestAnimationFrame(() => {
+        initialTarget.scrollIntoView({ behavior: 'auto', block: 'start' });
       });
-      if (!response.ok) throw new Error(`GitHub Releases returned ${response.status}`);
-
-      const release = await response.json();
-      const apk = Array.isArray(release.assets)
-        ? release.assets.find(asset => typeof asset.name === 'string' && asset.name.toLowerCase() === 'nudge.apk')
-        : null;
-      const apkUrl = apk && typeof apk.browser_download_url === 'string'
-        ? apk.browser_download_url
-        : githubLatestApk;
-      const releaseUrl = typeof release.html_url === 'string' && release.html_url
-        ? release.html_url
-        : githubLatestReleasePage;
-
-      downloadLinks.forEach(link => { link.href = apkUrl; });
-      releaseLinks.forEach(link => { link.href = releaseUrl; });
-    } catch (error) {
-      // Keep the latest-release redirect as the fallback.
-      console.warn('Nudge latest release details could not be loaded; using GitHub latest-release links.', error);
     }
-  };
+  }
 
-  updateLatestRelease();
+  // Internal links scroll to their section without adding #fragment text to the URL.
+  // replaceState keeps the address clean and avoids creating a history entry per section.
+  $$('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      const href = link.getAttribute('href');
+      if (!href || href.length < 2) return;
+
+      let targetId;
+      try {
+        targetId = decodeURIComponent(href.slice(1));
+      } catch (_) {
+        return;
+      }
+
+      const target = document.getElementById(targetId);
+      if (!target) return;
+
+      event.preventDefault();
+      target.scrollIntoView({
+        behavior: reducedMotion ? 'auto' : 'smooth',
+        block: 'start'
+      });
+
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(window.history.state, '', cleanCurrentUrl());
+      }
+    });
+  });
 
   // Enhance the mobile navigation only after its controls are available.
   const menuButton = $('.menu-toggle');
